@@ -1,5 +1,5 @@
 ### Project overview
-A brief description of the project's goals, objectives, and target audience.
+_A brief description of the project's goals, objectives, and target audience._
 
 Students often work together and exchange what they learned in different courses. This leads to knowledge being passed on from year to year. However, if one does not know a person who has already taken the respective course, a forum with additional information can be very helpful.
 At University of Zurich there were two applications that both provided some helpful functionality. The first was the app [Bestande](https://bestande.ch) which provided the possibility to rate subjects and allowed to share some comments in a chat. 
@@ -9,7 +9,7 @@ However, the above tools have been discontinued which was the starting point of 
 **ICU Connect** is a social network that is intended to be used by students of UZH / IFI. The tool allows students to get insights about the content and quality of the course over the past few years through ratings, shared files, posts and the subsequent conversations between users. 
 
 ### Technical architecture
-An overview of the technical architecture, including the technologies used, the system's design, and the system's components.
+_An overview of the technical architecture, including the technologies used, the system's design, and the system's components._
 The project consists of a two code bases, [ICU Connect Frontend](https://github.com/The-Agile-Avengers/icu-connect-frontend) and [ICU Connect Backend](https://github.com/The-Agile-Avengers/icu-connect-backend).
 
 TODO: Frontend
@@ -23,15 +23,16 @@ The backend is based on
 
 
 ### Installation and setup
-Detailed instructions on how to install and configure the system, including any dependencies.
-User documentation: A guide for end-users explaining how to use the system, including any necessary login information, common workflows, and FAQs.
+_Detailed instructions on how to install and configure the system, including any dependencies._
+### User documentation
+_A guide for end-users explaining how to use the system, including any necessary login information, common workflows, and FAQs._
 ### Developer documentation
-Technical documentation for developers, including how to set up a development environment, how to contribute code, and any relevant coding guidelines.
+_Technical documentation for developers, including how to set up a development environment, how to contribute code, and any relevant coding guidelines._
 ### Testing and QA
-Information about the testing process, including the types of tests that were performed and any issues that were identified and resolved.
+_Information about the testing process, including the types of tests that were performed and any issues that were identified and resolved._
 ### Deployment and release management
-Details about how the system is deployed and released to production, including any relevant deployment scripts, release notes, and versioning information.
+_Details about how the system is deployed and released to production, including any relevant deployment scripts, release notes, and versioning information._
 ### Troubleshooting
-Information about common issues that may arise during system usage and how to troubleshoot and resolve them.
+_Information about common issues that may arise during system usage and how to troubleshoot and resolve them._
 ### Roadmap and future development
-A roadmap for future development, including planned features, enhancements, and bug fixes.
+_A roadmap for future development, including planned features, enhancements, and bug fixes._
