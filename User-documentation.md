@@ -21,7 +21,7 @@ If no community with this name exist, you can create a new one.
 <img width="1093" alt="image" src="https://github.com/The-Agile-Avengers/icu-connect-frontend/assets/91197819/7f0e914e-329f-47f2-b6cf-fa63480b0f60">
 
 When all fields are filled out, you can click on Create, and you will be redirected to the Create community.
-<img width="1097" alt="image" src="https://github.com/The-Agile-Avengers/icu-connect-frontend/assets/91197819/5b893a9f-59eb-4f49-baad-265363609eeb">
+<img width="500" alt="image" src="https://github.com/The-Agile-Avengers/icu-connect-frontend/assets/91197819/5b893a9f-59eb-4f49-baad-265363609eeb">
 
 Since you create the course, all values are still empty, and you can create your first post! In order to easily access the community again, please join the community as described below.
 
