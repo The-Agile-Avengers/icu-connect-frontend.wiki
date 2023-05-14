@@ -12,7 +12,12 @@ However, the above tools have been discontinued which was the starting point of 
 _An overview of the technical architecture, including the technologies used, the system's design, and the system's components._
 The project consists of a two code bases, [ICU Connect Frontend](https://github.com/The-Agile-Avengers/icu-connect-frontend) and [ICU Connect Backend](https://github.com/The-Agile-Avengers/icu-connect-backend).
 
-TODO: Frontend
+The frontend is based on
+| Tool | Version |
+| --- | ----------- |
+| Typescript | [5.0.2](https://www.typescriptlang.org/) |
+| React | [18.2.0](https://legacy.reactjs.org/versions/) |
+| Axios | [1.3.4](https://axios-http.com/docs/intro) |
 
 The backend is based on
 | Tool | Version |
