@@ -1,0 +1,1 @@
+An overview of the technical architecture, including the technologies used, the system's design, and the system's components. The project consists of a two code bases, [ICU Connect Frontend](https://github.com/The-Agile-Avengers/icu-connect-frontend) and [ICU Connect Backend](https://github.com/The-Agile-Avengers/icu-connect-backend).
