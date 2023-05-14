@@ -16,8 +16,8 @@ The frontend is based on
 | Tool | Version |
 | --- | ----------- |
 | Typescript | [5.0.2](https://www.typescriptlang.org/) |
-| React | [18.2.0](https://legacy.reactjs.org/versions/) |
-| Axios | [1.3.4](https://axios-http.com/docs/intro) |
+| ReactJS | [18.2.0](https://legacy.reactjs.org/versions/) |
+| Mui | [5.13.0](https://mui.com/versions/) |
 
 The backend is based on
 | Tool | Version |
