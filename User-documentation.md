@@ -63,8 +63,15 @@ Another key feature of ICU Connect is the possibility to upload files, such as s
 
 <img width="462" alt="image" src="https://github.com/The-Agile-Avengers/icu-connect-frontend/assets/91197819/0190de69-ee0f-4fce-a38e-f3dad899c56d">
 
-in order to download or delete, please click on the download icon or delete icon. Before a file can be delete, you need to confirm.
+in order to download or delete, please click on the download icon or delete icon. Before a file can be deleted, you need to confirm.
+
+## Edit Profil
+
+In order to edit your profile, please go to My Settings. Currently, each user can change their email, study area and Avatar. In the future, the user will also be able to adjust further values.
 
 
+## User Support
+
+In case of any issues, the ICU is happy to help and assist. Please contact us under // TODO add ICU mail
 
 
