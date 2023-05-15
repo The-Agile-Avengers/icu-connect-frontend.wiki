@@ -7,4 +7,4 @@ Certain design decisions were made to ensure consistency among both, frontend an
 * Each user can only rate a community once.
 * Contents of ICU Connect are only accessible for logged in users.
 
-The specifics of the backend implementation including backend-specific design decisions can be found in the [ICU Connect Backend Wiki](https://github.com/The-Agile-Avengers/icu-connect-backend/wiki). 
+The specifics of the backend implementation including backend-specific design decisions can be found in the [ICU Connect Backend Wiki](https://github.com/The-Agile-Avengers/icu-connect-backend/wiki/Developer-Documentation#design-decisions). 
