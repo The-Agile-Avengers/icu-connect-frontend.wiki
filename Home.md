@@ -26,6 +26,8 @@ The backend is based on
 | Spring Boot | [3.0.4](https://mvnrepository.com/artifact/org.springframework.boot/spring-boot/3.0.4#:~:text=Spring%20Boot%20»%203.0.-,4,get%20started%20with%20minimum%20configuration.) |
 | Maven | [3.9.1](https://maven.apache.org/docs/3.9.1/release-notes.html) |
 
+The database used by the backend is MySQL.
+
 
 ### Installation and setup
 _Detailed instructions on how to install and configure the system, including any dependencies._
