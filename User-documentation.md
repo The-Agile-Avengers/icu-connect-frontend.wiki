@@ -69,9 +69,12 @@ in order to download or delete, please click on the download icon or delete icon
 
 In order to edit your profile, please go to My Settings. Currently, each user can change their email, study area and Avatar. In the future, the user will also be able to adjust further values.
 
+<img width="937" alt="image" src="https://github.com/The-Agile-Avengers/icu-connect-frontend/assets/91197819/20866142-1137-4585-a6be-c6c0de19304e">
+
+
 
 ## User Support
 
-In case of any issues, the ICU is happy to help and assist. Please contact us under // TODO add ICU mail
+In case of any issues, the ICU is happy to help and assist. Please contact the ICU.
 
 
