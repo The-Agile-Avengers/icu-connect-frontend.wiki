@@ -1,3 +1,12 @@
-In the following page, the most used terms will be defined to create a shared understanding.
+The following terms are often used in the Documentation of the ICU Connect web application. Therefore, these terms will be defined to create a shared understanding. 
 
+| Term | Explenation |
+| --- | ----------- |
+| Community | A community refers to a group of individuals who share common interests, goals, or activities. In the context of our web application, the community represents the students of a course that interacts and engages with each other, contributing to discussions, sharing information, and providing support within the application.|
+| Post | [A post refers to content or message created by a user within the ICU Connect. It can only include text and is often used to share information, ask questions, or initiate discussions within the community. Posts can be viewed, commented on, and interacted with by other users. |
+| Rating | A rating is a numerical or qualitative evaluation given by users to indicate their opinion on the course referred in this community.  Ratings allow users to express their satisfaction, quality perception, or overall experience related to a specific course, such as course content, workload and teaching |
+| Comment | Comments are texts that allow users to answer posts and are a way to discuss a course topic.|
+| Components | Components are modular building blocks within a web application that encapsulate specific functionalities or user interface elements. They are reusable and self-contained units of code that can be combined or composed to create larger, more complex structures. Components enhance code modularity, reusability, and maintainability, enabling efficient development and customization of the application's features and interface. |
+| React Hook Form | [React Hook Form](https://react-hook-form.com/) is a library or tool that provides a set of reusable hooks and utilities for building forms in React applications. It simplifies form management by offering convenient methods for form validation, handling form state, and managing user input. React Hook Form enhances the development experience by reducing boilerplate code and providing a declarative and efficient approach to form handling. |
+| React | [React|(https://react.dev/) is a popular JavaScript library for building user interfaces. It allows developers to create reusable UI components and efficiently update the user interface based on data or application state changes. React promotes a component-based approach to UI development, enabling developers to build interactive and dynamic web applications. |
  
