@@ -8,3 +8,5 @@ The second tool was ICU Help. Its focus was to exchange files about the courses 
 However, the above tools have been discontinued which was the starting point of this project, ICU Connect. The motivation was to create an improved and extended tool.
 
 **ICU Connect** is a social network that is intended to be used by students of UZH / IFI. The tool allows students to get insights about the content and quality of the course over the past few years through ratings, shared files, posts and the subsequent conversations between users. 
+
+This is the main documentation of the project. For backend-specific information there is a [Backend Wiki](https://github.com/The-Agile-Avengers/icu-connect-backend/wiki/Entities)
